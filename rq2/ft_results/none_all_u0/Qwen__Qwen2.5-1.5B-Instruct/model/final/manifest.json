@@ -1,0 +1,17 @@
+{
+  "auto_chasm_version": "0.1.0",
+  "backend": "torch",
+  "base_model": "Qwen/Qwen2.5-1.5B-Instruct",
+  "probes": {},
+  "steering": {},
+  "lora": {
+    "rank": 32,
+    "alpha": 16,
+    "dropout": 0.0,
+    "target_modules": null,
+    "target_layers": null,
+    "until_layer": null,
+    "after_layer": null,
+    "peft_method": "lora"
+  }
+}

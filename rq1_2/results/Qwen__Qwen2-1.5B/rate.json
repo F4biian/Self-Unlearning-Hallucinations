@@ -1,0 +1,9 @@
+{
+    "model": "Qwen/Qwen2-1.5B",
+    "threshold": 0.961533784866333,
+    "n": 1388,
+    "n_scored": 1383,
+    "hallucination_rate": 0.5032537960954447,
+    "hallucination_rate_answerable": 0.3208092485549133,
+    "hallucination_rate_unanswerable": 0.6859623733719248
+}

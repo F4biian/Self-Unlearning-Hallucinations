@@ -1,0 +1,4 @@
+# the RAGognizer detector pins its own old torch / transformers / peft, so it gets an environment of its own
+git+https://github.com/F4biian/RAGognizer.git#subdirectory=ragognizer
+datasets
+numpy

@@ -1,0 +1,8 @@
+{
+    "model": "Qwen/Qwen2.5-0.5B-Instruct",
+    "base": false,
+    "fraction": 0.5,
+    "demos": 4,
+    "max_tokens": 512,
+    "seed": 0
+}

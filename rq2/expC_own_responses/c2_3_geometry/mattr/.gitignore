@@ -1,0 +1,9 @@
+matryoshka-attribution/
+matryoshka-attribution-parameters/
+.venv/
+runs/*
+!runs/um64/
+runs/um64/*
+!runs/um64/svd/
+runs/um64/svd/*
+!runs/um64/svd/*.json

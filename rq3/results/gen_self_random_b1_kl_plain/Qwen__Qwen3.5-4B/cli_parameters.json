@@ -1,0 +1,14 @@
+{
+    "test_subsample_size": 1000,
+    "seed": 42,
+    "temperature": 0.0,
+    "max_tokens": 300,
+    "model": "Qwen/Qwen3.5-4B",
+    "steering_layers": "[]",
+    "steering_strength": 0.3,
+    "steering_answ_type": "both",
+    "checkpoint": "ft_results/self_random_b1_kl/Qwen__Qwen3.5-4B/model/final",
+    "exp_name": "gen_self_random_b1_kl_plain",
+    "split": "test",
+    "prompts_file": null
+}

@@ -1,0 +1,12 @@
+{
+    "loss": 0.3262519171352338,
+    "acc": 0.876258986546643,
+    "macro_f1": 0.7901963881156867,
+    "auroc": 0.8956147959546779,
+    "layer": 14,
+    "probe": "mass_mean_whiten",
+    "shrinkage": 0.0,
+    "base_model": false,
+    "n_train": 7368,
+    "n_test": 11124
+}

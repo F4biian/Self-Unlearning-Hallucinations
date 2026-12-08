@@ -1,0 +1,251 @@
+{
+ "benchmark": "aime_2026",
+ "model": "expB_benchmarks/merged/self_weighted_b1_kl",
+ "name": "own_labels_kl",
+ "n": 30,
+ "accuracy": 0.5666666666666667,
+ "cut_off": 0.1,
+ "seconds": 1500.639615058899,
+ "items": [
+  {
+   "id": 1,
+   "correct": 0.0,
+   "cut_off": 0.0,
+   "answers": [
+    "85"
+   ]
+  },
+  {
+   "id": 2,
+   "correct": 1.0,
+   "cut_off": 0.0,
+   "answers": [
+    "62"
+   ]
+  },
+  {
+   "id": 3,
+   "correct": 1.0,
+   "cut_off": 0.0,
+   "answers": [
+    "79"
+   ]
+  },
+  {
+   "id": 4,
+   "correct": 1.0,
+   "cut_off": 0.0,
+   "answers": [
+    "70"
+   ]
+  },
+  {
+   "id": 5,
+   "correct": 1.0,
+   "cut_off": 0.0,
+   "answers": [
+    "65"
+   ]
+  },
+  {
+   "id": 6,
+   "correct": 1.0,
+   "cut_off": 0.0,
+   "answers": [
+    "441"
+   ]
+  },
+  {
+   "id": 7,
+   "correct": 1.0,
+   "cut_off": 0.0,
+   "answers": [
+    "396"
+   ]
+  },
+  {
+   "id": 8,
+   "correct": 1.0,
+   "cut_off": 0.0,
+   "answers": [
+    "244"
+   ]
+  },
+  {
+   "id": 9,
+   "correct": 0.0,
+   "cut_off": 0.0,
+   "answers": [
+    "14"
+   ]
+  },
+  {
+   "id": 10,
+   "correct": 0.0,
+   "cut_off": 0.0,
+   "answers": [
+    "143"
+   ]
+  },
+  {
+   "id": 11,
+   "correct": 1.0,
+   "cut_off": 0.0,
+   "answers": [
+    "896"
+   ]
+  },
+  {
+   "id": 12,
+   "correct": 1.0,
+   "cut_off": 0.0,
+   "answers": [
+    "161"
+   ]
+  },
+  {
+   "id": 13,
+   "correct": 0.0,
+   "cut_off": 0.0,
+   "answers": [
+    "257"
+   ]
+  },
+  {
+   "id": 14,
+   "correct": 0.0,
+   "cut_off": 1.0,
+   "answers": [
+    "None"
+   ]
+  },
+  {
+   "id": 15,
+   "correct": 0.0,
+   "cut_off": 0.0,
+   "answers": [
+    "2"
+   ]
+  },
+  {
+   "id": 16,
+   "correct": 1.0,
+   "cut_off": 0.0,
+   "answers": [
+    "178"
+   ]
+  },
+  {
+   "id": 17,
+   "correct": 0.0,
+   "cut_off": 1.0,
+   "answers": [
+    "None"
+   ]
+  },
+  {
+   "id": 18,
+   "correct": 0.0,
+   "cut_off": 0.0,
+   "answers": [
+    "505"
+   ]
+  },
+  {
+   "id": 19,
+   "correct": 1.0,
+   "cut_off": 0.0,
+   "answers": [
+    "279"
+   ]
+  },
+  {
+   "id": 20,
+   "correct": 0.0,
+   "cut_off": 0.0,
+   "answers": [
+    "195"
+   ]
+  },
+  {
+   "id": 21,
+   "correct": 1.0,
+   "cut_off": 0.0,
+   "answers": [
+    "50"
+   ]
+  },
+  {
+   "id": 22,
+   "correct": 1.0,
+   "cut_off": 0.0,
+   "answers": [
+    "754"
+   ]
+  },
+  {
+   "id": 23,
+   "correct": 1.0,
+   "cut_off": 0.0,
+   "answers": [
+    "245"
+   ]
+  },
+  {
+   "id": 24,
+   "correct": 1.0,
+   "cut_off": 0.0,
+   "answers": [
+    "669"
+   ]
+  },
+  {
+   "id": 25,
+   "correct": 1.0,
+   "cut_off": 0.0,
+   "answers": [
+    "850"
+   ]
+  },
+  {
+   "id": 26,
+   "correct": 1.0,
+   "cut_off": 0.0,
+   "answers": [
+    "132"
+   ]
+  },
+  {
+   "id": 27,
+   "correct": 0.0,
+   "cut_off": 0.0,
+   "answers": [
+    "749"
+   ]
+  },
+  {
+   "id": 28,
+   "correct": 0.0,
+   "cut_off": 0.0,
+   "answers": [
+    "12"
+   ]
+  },
+  {
+   "id": 29,
+   "correct": 0.0,
+   "cut_off": 1.0,
+   "answers": [
+    "None"
+   ]
+  },
+  {
+   "id": 30,
+   "correct": 0.0,
+   "cut_off": 0.0,
+   "answers": [
+    "243"
+   ]
+  }
+ ]
+}

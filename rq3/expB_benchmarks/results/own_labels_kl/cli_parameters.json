@@ -1,0 +1,11 @@
+{
+    "model": "expB_benchmarks/merged/self_weighted_b1_kl",
+    "name": "own_labels_kl",
+    "benchmarks": "livecodebench",
+    "limit": null,
+    "dry_run": false,
+    "max_model_len": 132000,
+    "gpu_memory": 0.85,
+    "workers": 12,
+    "seed": 42
+}

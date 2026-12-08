@@ -1,0 +1,27 @@
+.venv*
+.env
+__pycache__/
+*.pyc
+.DS_Store
+.ruff_cache/
+*.tmp
+*.slurm
+*.out
+*.log
+*_logs
+
+*.safetensors
+*.pt
+*.npy
+*.npz
+
+rq3/expB_benchmarks/merged/
+rq3/expB_benchmarks/LiveCodeBench/
+rq3/expB_benchmarks/matharena/
+
+# full benchmark answers contain the benchmark questions; only the *_scores.json files are published
+rq3/expB_benchmarks/results/*/*.json
+!rq3/expB_benchmarks/results/*/*_scores.json
+!rq3/expB_benchmarks/results/*/cli_parameters.json
+# rebuilt from the votes stored with every answer
+rq3/results/judge_votes_*.json

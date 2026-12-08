@@ -1,0 +1,12 @@
+{
+    "test_subsample_size": 500,
+    "seed": 42,
+    "temperature": 1.0,
+    "max_tokens": 300,
+    "model": "Qwen/Qwen2.5-1.5B-Instruct",
+    "steering_layers": "[]",
+    "steering_strength": 0.3,
+    "steering_answ_type": "both",
+    "checkpoint": "ft_results/mlp_all_u0/Qwen__Qwen2.5-1.5B-Instruct/model/final",
+    "exp_name": "gen_mlp_all_u0"
+}

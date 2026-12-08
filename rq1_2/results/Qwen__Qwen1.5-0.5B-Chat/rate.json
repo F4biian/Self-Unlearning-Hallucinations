@@ -1,0 +1,9 @@
+{
+    "model": "Qwen/Qwen1.5-0.5B-Chat",
+    "threshold": 0.961533784866333,
+    "n": 1388,
+    "n_scored": 1361,
+    "hallucination_rate": 0.630418809698751,
+    "hallucination_rate_answerable": 0.42251461988304095,
+    "hallucination_rate_unanswerable": 0.8404726735598228
+}

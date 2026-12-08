@@ -1,0 +1,12 @@
+{
+    "test_subsample_size": 1000,
+    "seed": 42,
+    "temperature": 1.0,
+    "max_tokens": 300,
+    "model": "meta-llama/Llama-3.1-8B-Instruct",
+    "steering_layers": "[]",
+    "steering_strength": 0.3,
+    "steering_answ_type": "both",
+    "checkpoint": "ft_results/llama31_linear_foreign-llama2/meta-llama__Llama-3.1-8B-Instruct/model/final",
+    "exp_name": "gen_llama31_linear_foreign-llama2"
+}

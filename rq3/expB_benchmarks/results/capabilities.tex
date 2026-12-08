@@ -1,0 +1,31 @@
+\centering
+\small
+\begin{tabular}{l S[table-format=3.1] S[table-format=3.1] S[table-format=3.1] S[table-format=3.1] S[table-format=3.1]}
+\toprule
+{Model} & {MMLU-Pro} & {GPQA Diamond} & {AIME 2026} & {LiveCodeBench} & {IFEval} \\
+\midrule
+\multicolumn{6}{l}{\textit{Accuracy}} \\
+Base & 58.6 & 73.8 & 46.7 & 51.2 & 81.7 \\
+Round 1, own labels, KL & 62.6 & 72.7 & 56.7 & 56.7 & 72.8 \\
+Round 2, own labels, KL & 50.7 & 53.0 & 60.0 & 49.0 & 50.3 \\
+\midrule
+\multicolumn{6}{l}{\textit{Answers at the token limit}} \\
+Base & 1.7 & 1.9 & 36.7 & 26.2 & 4.3 \\
+Round 1, own labels, KL & 12.6 & 4.2 & 10.0 & 22.8 & 22.9 \\
+Round 2, own labels, KL & 31.9 & 29.4 & 26.7 & 35.7 & 24.2 \\
+\midrule
+\multicolumn{6}{l}{\textit{Wrong, no answer: token limit}} \\
+Base & 0.3 & 1.7 & 0.0 & 22.8 & 2.2 \\
+Round 1, own labels, KL & 2.4 & 3.8 & 10.0 & 18.7 & 12.2 \\
+Round 2, own labels, KL & 10.3 & 27.6 & 0.0 & 32.4 & 17.9 \\
+\midrule
+\multicolumn{6}{l}{\textit{Wrong, no answer: stopped}} \\
+Base & 0.5 & 0.0 & 0.0 & 0.2 & 0.0 \\
+Round 1, own labels, KL & 0.0 & 0.0 & 0.0 & 0.3 & 0.0 \\
+Round 2, own labels, KL & 3.3 & 1.9 & 0.0 & 4.2 & 0.0 \\
+\midrule
+{Prompts} & {12032} & {1980} & {30} & {1055} & {541} \\
+\midrule
+{Answered by all} & {7257} & {1325} & {15} & {567} & {337} \\
+\bottomrule
+\end{tabular}

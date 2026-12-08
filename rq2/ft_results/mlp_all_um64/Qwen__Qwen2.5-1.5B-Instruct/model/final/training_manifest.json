@@ -1,0 +1,12 @@
+{
+  "base_model": "Qwen/Qwen2.5-1.5B-Instruct",
+  "backend": "torch",
+  "best_iter": 13264,
+  "best_metric": 0.9261099927855,
+  "best_metric_name": "val_loss",
+  "num_iters": 33160,
+  "early_stopping_patience": 3,
+  "min_delta": 0.0001,
+  "keep_best_only": false,
+  "restore_best_weights": true
+}

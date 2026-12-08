@@ -1,0 +1,6 @@
+{
+    "auroc": 0.6861545702331019,
+    "n_test": 2781,
+    "layer": 31,
+    "direction": "mass mean of the BASE model, fitted on the train split"
+}

@@ -1,0 +1,30 @@
+{
+  "auto_chasm_version": "0.1.0",
+  "backend": "torch",
+  "base_model": "Qwen/Qwen2.5-1.5B-Instruct",
+  "probes": {
+    "halluc": {
+      "whitened": false,
+      "layers": [
+        14
+      ],
+      "source": "hidden",
+      "aggregation": "concat",
+      "module_type": "mass_mean",
+      "module_config": {},
+      "granularity": "token",
+      "layer_norm": false
+    }
+  },
+  "steering": {},
+  "lora": {
+    "rank": 32,
+    "alpha": 16,
+    "dropout": 0.0,
+    "target_modules": null,
+    "target_layers": null,
+    "until_layer": null,
+    "after_layer": null,
+    "peft_method": "lora"
+  }
+}

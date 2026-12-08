@@ -1,0 +1,12 @@
+{
+    "test_subsample_size": 1000,
+    "seed": 42,
+    "temperature": 0.0,
+    "max_tokens": 300,
+    "model": "meta-llama/Llama-2-7b-chat-hf",
+    "steering_layers": "[]",
+    "steering_strength": 0.3,
+    "steering_answ_type": "both",
+    "checkpoint": "mattr/runs/um64/svd/checkpoints/top_0.05",
+    "exp_name": "mattr_um64_top_0.05"
+}

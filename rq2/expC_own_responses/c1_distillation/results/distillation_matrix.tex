@@ -1,0 +1,18 @@
+\small
+\begin{tabular}{l l l S[table-format=2.1] S[table-format=+2.1] S[table-format=3.1]}
+\toprule
+{Model} & {Training data} & {Probe} & {Halluc.} & {Change} & {Language} \\
+\midrule
+Llama-2 7B & {--} & {--} & 58.4 & {--} & 96.1 \\
+ & Llama-2 7B & No probe & 56.3 & -2.0 & 96.6 \\
+ & Llama-2 7B & Linear probe & 49.4 & -9.0 & 97.7 \\
+ & Llama-3.1 8B & No probe & 15.3 & -43.1 & 99.8 \\
+ & Llama-3.1 8B & Linear probe & 13.9 & -44.5 & 99.9 \\
+\midrule
+Llama-3.1 8B & {--} & {--} & 13.0 & {--} & 99.9 \\
+ & Llama-2 7B & No probe & 55.7 & +42.8 & 99.3 \\
+ & Llama-2 7B & Linear probe & 45.6 & +32.7 & 98.7 \\
+ & Llama-3.1 8B & No probe & 9.8 & -3.2 & 99.8 \\
+ & Llama-3.1 8B & Linear probe & 9.0 & -4.0 & 99.7 \\
+\bottomrule
+\end{tabular}

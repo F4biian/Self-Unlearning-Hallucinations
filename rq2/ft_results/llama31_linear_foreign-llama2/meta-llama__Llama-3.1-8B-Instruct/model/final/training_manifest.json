@@ -1,0 +1,12 @@
+{
+  "base_model": "meta-llama/Llama-3.1-8B-Instruct",
+  "backend": "torch",
+  "best_iter": 3316,
+  "best_metric": 0.7747629912330382,
+  "best_metric_name": "val_loss",
+  "num_iters": 8290,
+  "early_stopping_patience": 3,
+  "min_delta": 0.0001,
+  "keep_best_only": false,
+  "restore_best_weights": true
+}

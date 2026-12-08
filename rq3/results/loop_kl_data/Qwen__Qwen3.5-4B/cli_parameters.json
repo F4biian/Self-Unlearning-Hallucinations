@@ -1,0 +1,22 @@
+{
+    "model": "Qwen/Qwen3.5-4B",
+    "exp_name": "loop_kl_data",
+    "seed": 42,
+    "n_samples": 200,
+    "target_rate": 0.1,
+    "tolerance": 0.02,
+    "knob": "sentences",
+    "max_distractors": 32,
+    "max_sentences": 24,
+    "balances": "[1]",
+    "fixed_distractors": 0,
+    "distractors": "similar",
+    "train_limit": null,
+    "judge": false,
+    "max_tokens": 300,
+    "judge_script": "../rq13/llm_judge.py",
+    "judge_model": "z-ai/glm-5.3-flash",
+    "judge_workers": 15,
+    "checkpoint": "ft_results/self_weighted_b1_kl/Qwen__Qwen3.5-4B/model/final",
+    "knob_value": 24
+}

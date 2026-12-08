@@ -1,0 +1,22 @@
+{
+    "val_fraction": 0.1,
+    "batch_size": 1,
+    "grad_accum_steps": 4,
+    "save_steps_in_epochs": 0.25,
+    "seed": 42,
+    "max_seq_length": 1800,
+    "num_epochs": 3.0,
+    "learning_rate": 0.0002,
+    "lr_schedule": "cosine",
+    "warmup_ratio": 0.1,
+    "weight_decay": 0.0,
+    "early_stopping": 3,
+    "early_stopping_min_delta": 0.0001,
+    "probe_name": "halluc",
+    "probe_type": "mass_mean_whiten",
+    "prompt_type": "both",
+    "model": "Qwen/Qwen1.5-7B-Chat",
+    "boot_n": 100,
+    "boot_ci": 95.0,
+    "exp_name": "sep_mass_mean_whiten"
+}

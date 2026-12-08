@@ -1,0 +1,12 @@
+{
+    "backend": "torch",
+    "num_layers": 32,
+    "hidden_size": 2560,
+    "vocab_size": 248320,
+    "num_attention_heads": 16,
+    "intermediate_size": 9216,
+    "num_parameters": 4205751296,
+    "num_trainable_parameters": 4205751296,
+    "num_probes": 0,
+    "probe_parameters": {}
+}

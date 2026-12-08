@@ -1,0 +1,40 @@
+{
+  "auto_chasm_version": "0.1.0",
+  "backend": "torch",
+  "base_model": "meta-llama/Llama-3.1-8B-Instruct",
+  "dtype": "bfloat16",
+  "probes": {
+    "halluc": {
+      "whitened": false,
+      "layers": [
+        16
+      ],
+      "source": "hidden",
+      "aggregation": "concat",
+      "module_type": {
+        "__module_spec__": {
+          "hidden_dims": [],
+          "out_features": 1,
+          "activation": "relu",
+          "dropout": 0.0,
+          "input_layer_norm": false,
+          "bias": true
+        }
+      },
+      "module_config": {},
+      "granularity": "token",
+      "layer_norm": false
+    }
+  },
+  "steering": {},
+  "lora": {
+    "rank": 32,
+    "alpha": 16,
+    "dropout": 0.0,
+    "target_modules": null,
+    "target_layers": null,
+    "until_layer": null,
+    "after_layer": null,
+    "peft_method": "lora"
+  }
+}

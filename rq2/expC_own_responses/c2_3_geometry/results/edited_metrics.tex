@@ -1,0 +1,16 @@
+\small
+\begin{tabular}{l S[table-format=1.0] S[table-format=2.1] S[table-format=2.1] S[table-format=3.1] S[table-format=4.0]}
+\toprule
+{Model} & {Temp.} & {Halluc.} & {Answ. acc.} & {Language} & {Length} \\
+\midrule
+Base & 0 & 58.7 & 67.1 & 96.9 & 493 \\
+ & 1 & 58.4 & 65.3 & 96.1 & 497 \\
+LoRA 0.4$\times$ & 0 & 28.9 & 86.1 & 98.4 & 459 \\
+ & 1 & 33.1 & 83.6 & 98.4 & 456 \\
+Top edit per group 4$\times$ & 0 & 55.3 & 68.0 & 96.3 & 507 \\
+ & 1 & 52.7 & 66.3 & 96.7 & 517 \\
+Top 1\% & 0 & 28.2 & 85.0 & 96.3 & 486 \\
+Fine-tuned & 0 & 16.0 & 92.7 & 94.0 & 353 \\
+\rowcolor{gray!15}  & 1 & 29.2 & 88.1 & 49.9 & 313 \\
+\bottomrule
+\end{tabular}

@@ -1,0 +1,12 @@
+{
+  "base_model": "Qwen/Qwen3-0.6B",
+  "backend": "torch",
+  "best_iter": 0,
+  "best_metric": null,
+  "best_metric_name": "val_loss",
+  "num_iters": 19896,
+  "early_stopping_patience": 0,
+  "min_delta": 0.0001,
+  "keep_best_only": false,
+  "restore_best_weights": false
+}

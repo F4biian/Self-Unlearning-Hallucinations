@@ -1,0 +1,872 @@
+{
+  "auto_chasm_version": "0.1.0",
+  "backend": "torch",
+  "base_model": "Qwen/Qwen3-4B",
+  "probes": {
+    "L0": {
+      "layers": [
+        0
+      ],
+      "source": "hidden",
+      "aggregation": "concat",
+      "module_type": {
+        "__module_spec__": {
+          "hidden_dims": [
+            256
+          ],
+          "out_features": 1,
+          "activation": "relu",
+          "dropout": 0.0,
+          "input_layer_norm": false,
+          "bias": true
+        }
+      },
+      "module_config": {
+        "out_features": 1
+      },
+      "granularity": "token",
+      "layer_norm": false
+    },
+    "L1": {
+      "layers": [
+        1
+      ],
+      "source": "hidden",
+      "aggregation": "concat",
+      "module_type": {
+        "__module_spec__": {
+          "hidden_dims": [
+            256
+          ],
+          "out_features": 1,
+          "activation": "relu",
+          "dropout": 0.0,
+          "input_layer_norm": false,
+          "bias": true
+        }
+      },
+      "module_config": {
+        "out_features": 1
+      },
+      "granularity": "token",
+      "layer_norm": false
+    },
+    "L2": {
+      "layers": [
+        2
+      ],
+      "source": "hidden",
+      "aggregation": "concat",
+      "module_type": {
+        "__module_spec__": {
+          "hidden_dims": [
+            256
+          ],
+          "out_features": 1,
+          "activation": "relu",
+          "dropout": 0.0,
+          "input_layer_norm": false,
+          "bias": true
+        }
+      },
+      "module_config": {
+        "out_features": 1
+      },
+      "granularity": "token",
+      "layer_norm": false
+    },
+    "L3": {
+      "layers": [
+        3
+      ],
+      "source": "hidden",
+      "aggregation": "concat",
+      "module_type": {
+        "__module_spec__": {
+          "hidden_dims": [
+            256
+          ],
+          "out_features": 1,
+          "activation": "relu",
+          "dropout": 0.0,
+          "input_layer_norm": false,
+          "bias": true
+        }
+      },
+      "module_config": {
+        "out_features": 1
+      },
+      "granularity": "token",
+      "layer_norm": false
+    },
+    "L4": {
+      "layers": [
+        4
+      ],
+      "source": "hidden",
+      "aggregation": "concat",
+      "module_type": {
+        "__module_spec__": {
+          "hidden_dims": [
+            256
+          ],
+          "out_features": 1,
+          "activation": "relu",
+          "dropout": 0.0,
+          "input_layer_norm": false,
+          "bias": true
+        }
+      },
+      "module_config": {
+        "out_features": 1
+      },
+      "granularity": "token",
+      "layer_norm": false
+    },
+    "L5": {
+      "layers": [
+        5
+      ],
+      "source": "hidden",
+      "aggregation": "concat",
+      "module_type": {
+        "__module_spec__": {
+          "hidden_dims": [
+            256
+          ],
+          "out_features": 1,
+          "activation": "relu",
+          "dropout": 0.0,
+          "input_layer_norm": false,
+          "bias": true
+        }
+      },
+      "module_config": {
+        "out_features": 1
+      },
+      "granularity": "token",
+      "layer_norm": false
+    },
+    "L6": {
+      "layers": [
+        6
+      ],
+      "source": "hidden",
+      "aggregation": "concat",
+      "module_type": {
+        "__module_spec__": {
+          "hidden_dims": [
+            256
+          ],
+          "out_features": 1,
+          "activation": "relu",
+          "dropout": 0.0,
+          "input_layer_norm": false,
+          "bias": true
+        }
+      },
+      "module_config": {
+        "out_features": 1
+      },
+      "granularity": "token",
+      "layer_norm": false
+    },
+    "L7": {
+      "layers": [
+        7
+      ],
+      "source": "hidden",
+      "aggregation": "concat",
+      "module_type": {
+        "__module_spec__": {
+          "hidden_dims": [
+            256
+          ],
+          "out_features": 1,
+          "activation": "relu",
+          "dropout": 0.0,
+          "input_layer_norm": false,
+          "bias": true
+        }
+      },
+      "module_config": {
+        "out_features": 1
+      },
+      "granularity": "token",
+      "layer_norm": false
+    },
+    "L8": {
+      "layers": [
+        8
+      ],
+      "source": "hidden",
+      "aggregation": "concat",
+      "module_type": {
+        "__module_spec__": {
+          "hidden_dims": [
+            256
+          ],
+          "out_features": 1,
+          "activation": "relu",
+          "dropout": 0.0,
+          "input_layer_norm": false,
+          "bias": true
+        }
+      },
+      "module_config": {
+        "out_features": 1
+      },
+      "granularity": "token",
+      "layer_norm": false
+    },
+    "L9": {
+      "layers": [
+        9
+      ],
+      "source": "hidden",
+      "aggregation": "concat",
+      "module_type": {
+        "__module_spec__": {
+          "hidden_dims": [
+            256
+          ],
+          "out_features": 1,
+          "activation": "relu",
+          "dropout": 0.0,
+          "input_layer_norm": false,
+          "bias": true
+        }
+      },
+      "module_config": {
+        "out_features": 1
+      },
+      "granularity": "token",
+      "layer_norm": false
+    },
+    "L10": {
+      "layers": [
+        10
+      ],
+      "source": "hidden",
+      "aggregation": "concat",
+      "module_type": {
+        "__module_spec__": {
+          "hidden_dims": [
+            256
+          ],
+          "out_features": 1,
+          "activation": "relu",
+          "dropout": 0.0,
+          "input_layer_norm": false,
+          "bias": true
+        }
+      },
+      "module_config": {
+        "out_features": 1
+      },
+      "granularity": "token",
+      "layer_norm": false
+    },
+    "L11": {
+      "layers": [
+        11
+      ],
+      "source": "hidden",
+      "aggregation": "concat",
+      "module_type": {
+        "__module_spec__": {
+          "hidden_dims": [
+            256
+          ],
+          "out_features": 1,
+          "activation": "relu",
+          "dropout": 0.0,
+          "input_layer_norm": false,
+          "bias": true
+        }
+      },
+      "module_config": {
+        "out_features": 1
+      },
+      "granularity": "token",
+      "layer_norm": false
+    },
+    "L12": {
+      "layers": [
+        12
+      ],
+      "source": "hidden",
+      "aggregation": "concat",
+      "module_type": {
+        "__module_spec__": {
+          "hidden_dims": [
+            256
+          ],
+          "out_features": 1,
+          "activation": "relu",
+          "dropout": 0.0,
+          "input_layer_norm": false,
+          "bias": true
+        }
+      },
+      "module_config": {
+        "out_features": 1
+      },
+      "granularity": "token",
+      "layer_norm": false
+    },
+    "L13": {
+      "layers": [
+        13
+      ],
+      "source": "hidden",
+      "aggregation": "concat",
+      "module_type": {
+        "__module_spec__": {
+          "hidden_dims": [
+            256
+          ],
+          "out_features": 1,
+          "activation": "relu",
+          "dropout": 0.0,
+          "input_layer_norm": false,
+          "bias": true
+        }
+      },
+      "module_config": {
+        "out_features": 1
+      },
+      "granularity": "token",
+      "layer_norm": false
+    },
+    "L14": {
+      "layers": [
+        14
+      ],
+      "source": "hidden",
+      "aggregation": "concat",
+      "module_type": {
+        "__module_spec__": {
+          "hidden_dims": [
+            256
+          ],
+          "out_features": 1,
+          "activation": "relu",
+          "dropout": 0.0,
+          "input_layer_norm": false,
+          "bias": true
+        }
+      },
+      "module_config": {
+        "out_features": 1
+      },
+      "granularity": "token",
+      "layer_norm": false
+    },
+    "L15": {
+      "layers": [
+        15
+      ],
+      "source": "hidden",
+      "aggregation": "concat",
+      "module_type": {
+        "__module_spec__": {
+          "hidden_dims": [
+            256
+          ],
+          "out_features": 1,
+          "activation": "relu",
+          "dropout": 0.0,
+          "input_layer_norm": false,
+          "bias": true
+        }
+      },
+      "module_config": {
+        "out_features": 1
+      },
+      "granularity": "token",
+      "layer_norm": false
+    },
+    "L16": {
+      "layers": [
+        16
+      ],
+      "source": "hidden",
+      "aggregation": "concat",
+      "module_type": {
+        "__module_spec__": {
+          "hidden_dims": [
+            256
+          ],
+          "out_features": 1,
+          "activation": "relu",
+          "dropout": 0.0,
+          "input_layer_norm": false,
+          "bias": true
+        }
+      },
+      "module_config": {
+        "out_features": 1
+      },
+      "granularity": "token",
+      "layer_norm": false
+    },
+    "L17": {
+      "layers": [
+        17
+      ],
+      "source": "hidden",
+      "aggregation": "concat",
+      "module_type": {
+        "__module_spec__": {
+          "hidden_dims": [
+            256
+          ],
+          "out_features": 1,
+          "activation": "relu",
+          "dropout": 0.0,
+          "input_layer_norm": false,
+          "bias": true
+        }
+      },
+      "module_config": {
+        "out_features": 1
+      },
+      "granularity": "token",
+      "layer_norm": false
+    },
+    "L18": {
+      "layers": [
+        18
+      ],
+      "source": "hidden",
+      "aggregation": "concat",
+      "module_type": {
+        "__module_spec__": {
+          "hidden_dims": [
+            256
+          ],
+          "out_features": 1,
+          "activation": "relu",
+          "dropout": 0.0,
+          "input_layer_norm": false,
+          "bias": true
+        }
+      },
+      "module_config": {
+        "out_features": 1
+      },
+      "granularity": "token",
+      "layer_norm": false
+    },
+    "L19": {
+      "layers": [
+        19
+      ],
+      "source": "hidden",
+      "aggregation": "concat",
+      "module_type": {
+        "__module_spec__": {
+          "hidden_dims": [
+            256
+          ],
+          "out_features": 1,
+          "activation": "relu",
+          "dropout": 0.0,
+          "input_layer_norm": false,
+          "bias": true
+        }
+      },
+      "module_config": {
+        "out_features": 1
+      },
+      "granularity": "token",
+      "layer_norm": false
+    },
+    "L20": {
+      "layers": [
+        20
+      ],
+      "source": "hidden",
+      "aggregation": "concat",
+      "module_type": {
+        "__module_spec__": {
+          "hidden_dims": [
+            256
+          ],
+          "out_features": 1,
+          "activation": "relu",
+          "dropout": 0.0,
+          "input_layer_norm": false,
+          "bias": true
+        }
+      },
+      "module_config": {
+        "out_features": 1
+      },
+      "granularity": "token",
+      "layer_norm": false
+    },
+    "L21": {
+      "layers": [
+        21
+      ],
+      "source": "hidden",
+      "aggregation": "concat",
+      "module_type": {
+        "__module_spec__": {
+          "hidden_dims": [
+            256
+          ],
+          "out_features": 1,
+          "activation": "relu",
+          "dropout": 0.0,
+          "input_layer_norm": false,
+          "bias": true
+        }
+      },
+      "module_config": {
+        "out_features": 1
+      },
+      "granularity": "token",
+      "layer_norm": false
+    },
+    "L22": {
+      "layers": [
+        22
+      ],
+      "source": "hidden",
+      "aggregation": "concat",
+      "module_type": {
+        "__module_spec__": {
+          "hidden_dims": [
+            256
+          ],
+          "out_features": 1,
+          "activation": "relu",
+          "dropout": 0.0,
+          "input_layer_norm": false,
+          "bias": true
+        }
+      },
+      "module_config": {
+        "out_features": 1
+      },
+      "granularity": "token",
+      "layer_norm": false
+    },
+    "L23": {
+      "layers": [
+        23
+      ],
+      "source": "hidden",
+      "aggregation": "concat",
+      "module_type": {
+        "__module_spec__": {
+          "hidden_dims": [
+            256
+          ],
+          "out_features": 1,
+          "activation": "relu",
+          "dropout": 0.0,
+          "input_layer_norm": false,
+          "bias": true
+        }
+      },
+      "module_config": {
+        "out_features": 1
+      },
+      "granularity": "token",
+      "layer_norm": false
+    },
+    "L24": {
+      "layers": [
+        24
+      ],
+      "source": "hidden",
+      "aggregation": "concat",
+      "module_type": {
+        "__module_spec__": {
+          "hidden_dims": [
+            256
+          ],
+          "out_features": 1,
+          "activation": "relu",
+          "dropout": 0.0,
+          "input_layer_norm": false,
+          "bias": true
+        }
+      },
+      "module_config": {
+        "out_features": 1
+      },
+      "granularity": "token",
+      "layer_norm": false
+    },
+    "L25": {
+      "layers": [
+        25
+      ],
+      "source": "hidden",
+      "aggregation": "concat",
+      "module_type": {
+        "__module_spec__": {
+          "hidden_dims": [
+            256
+          ],
+          "out_features": 1,
+          "activation": "relu",
+          "dropout": 0.0,
+          "input_layer_norm": false,
+          "bias": true
+        }
+      },
+      "module_config": {
+        "out_features": 1
+      },
+      "granularity": "token",
+      "layer_norm": false
+    },
+    "L26": {
+      "layers": [
+        26
+      ],
+      "source": "hidden",
+      "aggregation": "concat",
+      "module_type": {
+        "__module_spec__": {
+          "hidden_dims": [
+            256
+          ],
+          "out_features": 1,
+          "activation": "relu",
+          "dropout": 0.0,
+          "input_layer_norm": false,
+          "bias": true
+        }
+      },
+      "module_config": {
+        "out_features": 1
+      },
+      "granularity": "token",
+      "layer_norm": false
+    },
+    "L27": {
+      "layers": [
+        27
+      ],
+      "source": "hidden",
+      "aggregation": "concat",
+      "module_type": {
+        "__module_spec__": {
+          "hidden_dims": [
+            256
+          ],
+          "out_features": 1,
+          "activation": "relu",
+          "dropout": 0.0,
+          "input_layer_norm": false,
+          "bias": true
+        }
+      },
+      "module_config": {
+        "out_features": 1
+      },
+      "granularity": "token",
+      "layer_norm": false
+    },
+    "L28": {
+      "layers": [
+        28
+      ],
+      "source": "hidden",
+      "aggregation": "concat",
+      "module_type": {
+        "__module_spec__": {
+          "hidden_dims": [
+            256
+          ],
+          "out_features": 1,
+          "activation": "relu",
+          "dropout": 0.0,
+          "input_layer_norm": false,
+          "bias": true
+        }
+      },
+      "module_config": {
+        "out_features": 1
+      },
+      "granularity": "token",
+      "layer_norm": false
+    },
+    "L29": {
+      "layers": [
+        29
+      ],
+      "source": "hidden",
+      "aggregation": "concat",
+      "module_type": {
+        "__module_spec__": {
+          "hidden_dims": [
+            256
+          ],
+          "out_features": 1,
+          "activation": "relu",
+          "dropout": 0.0,
+          "input_layer_norm": false,
+          "bias": true
+        }
+      },
+      "module_config": {
+        "out_features": 1
+      },
+      "granularity": "token",
+      "layer_norm": false
+    },
+    "L30": {
+      "layers": [
+        30
+      ],
+      "source": "hidden",
+      "aggregation": "concat",
+      "module_type": {
+        "__module_spec__": {
+          "hidden_dims": [
+            256
+          ],
+          "out_features": 1,
+          "activation": "relu",
+          "dropout": 0.0,
+          "input_layer_norm": false,
+          "bias": true
+        }
+      },
+      "module_config": {
+        "out_features": 1
+      },
+      "granularity": "token",
+      "layer_norm": false
+    },
+    "L31": {
+      "layers": [
+        31
+      ],
+      "source": "hidden",
+      "aggregation": "concat",
+      "module_type": {
+        "__module_spec__": {
+          "hidden_dims": [
+            256
+          ],
+          "out_features": 1,
+          "activation": "relu",
+          "dropout": 0.0,
+          "input_layer_norm": false,
+          "bias": true
+        }
+      },
+      "module_config": {
+        "out_features": 1
+      },
+      "granularity": "token",
+      "layer_norm": false
+    },
+    "L32": {
+      "layers": [
+        32
+      ],
+      "source": "hidden",
+      "aggregation": "concat",
+      "module_type": {
+        "__module_spec__": {
+          "hidden_dims": [
+            256
+          ],
+          "out_features": 1,
+          "activation": "relu",
+          "dropout": 0.0,
+          "input_layer_norm": false,
+          "bias": true
+        }
+      },
+      "module_config": {
+        "out_features": 1
+      },
+      "granularity": "token",
+      "layer_norm": false
+    },
+    "L33": {
+      "layers": [
+        33
+      ],
+      "source": "hidden",
+      "aggregation": "concat",
+      "module_type": {
+        "__module_spec__": {
+          "hidden_dims": [
+            256
+          ],
+          "out_features": 1,
+          "activation": "relu",
+          "dropout": 0.0,
+          "input_layer_norm": false,
+          "bias": true
+        }
+      },
+      "module_config": {
+        "out_features": 1
+      },
+      "granularity": "token",
+      "layer_norm": false
+    },
+    "L34": {
+      "layers": [
+        34
+      ],
+      "source": "hidden",
+      "aggregation": "concat",
+      "module_type": {
+        "__module_spec__": {
+          "hidden_dims": [
+            256
+          ],
+          "out_features": 1,
+          "activation": "relu",
+          "dropout": 0.0,
+          "input_layer_norm": false,
+          "bias": true
+        }
+      },
+      "module_config": {
+        "out_features": 1
+      },
+      "granularity": "token",
+      "layer_norm": false
+    },
+    "L35": {
+      "layers": [
+        35
+      ],
+      "source": "hidden",
+      "aggregation": "concat",
+      "module_type": {
+        "__module_spec__": {
+          "hidden_dims": [
+            256
+          ],
+          "out_features": 1,
+          "activation": "relu",
+          "dropout": 0.0,
+          "input_layer_norm": false,
+          "bias": true
+        }
+      },
+      "module_config": {
+        "out_features": 1
+      },
+      "granularity": "token",
+      "layer_norm": false
+    }
+  },
+  "steering": {}
+}

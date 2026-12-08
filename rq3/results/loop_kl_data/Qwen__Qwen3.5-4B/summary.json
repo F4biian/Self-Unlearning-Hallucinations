@@ -1,0 +1,21 @@
+{
+    "knob": "sentences",
+    "value": 24,
+    "found": true,
+    "searched": false,
+    "max_tokens": 1440,
+    "max_prompt_tokens": 1171,
+    "max_response_tokens": 1440,
+    "barrier": 1.6540569092009656,
+    "weight_share": 0.04071391905950361,
+    "text_share": 0.08455108505144363,
+    "balances": [
+        1
+    ],
+    "files": {
+        "prompts_train": "results/loop_kl_data/Qwen__Qwen3.5-4B/prompts_train_sentences24.json",
+        "prompts_test": "results/loop_kl_data/Qwen__Qwen3.5-4B/prompts_test_sentences24.json",
+        "data_sft": "results/loop_kl_data/Qwen__Qwen3.5-4B/data_sft.json",
+        "data_weighted_b1": "results/loop_kl_data/Qwen__Qwen3.5-4B/data_weighted_b1.json"
+    }
+}

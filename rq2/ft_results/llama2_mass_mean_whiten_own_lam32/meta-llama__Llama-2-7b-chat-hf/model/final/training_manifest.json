@@ -1,0 +1,12 @@
+{
+  "base_model": "meta-llama/Llama-2-7b-chat-hf",
+  "backend": "torch",
+  "best_iter": 2487,
+  "best_metric": 17.60250295197551,
+  "best_metric_name": "val_loss",
+  "num_iters": 8290,
+  "early_stopping_patience": 3,
+  "min_delta": 0.0001,
+  "keep_best_only": false,
+  "restore_best_weights": true
+}

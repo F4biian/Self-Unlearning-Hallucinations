@@ -1,0 +1,32 @@
+\centering
+\footnotesize
+\setlength{\tabcolsep}{2.5pt}
+\begin{tabular}{l l S[table-format=2.1] S[table-format=2.1] S[table-format=2.1] S[table-format=2.1] S[table-format=2.1] S[table-format=2.1] S[table-format=2.1] S[table-format=3.1] S[table-format=3.1] S[table-format=4.0]}
+\toprule
+ & & \multicolumn{3}{c}{Hallucination} & \multicolumn{3}{c}{Refusal} & & & & \\
+\cmidrule(lr){3-5} \cmidrule(lr){6-8}
+{Prompts} & {Model} & {All} & {Ans.} & {Unans.} & {All} & {Ans.} & {Unans.} & {Acc.} & {Lang.} & {Compl.} & {Chars} \\
+\midrule
+\multicolumn{12}{l}{\textit{All responses}} \\
+Hard & Base & 39.9 & 55.5 & 24.3 & 47.6 & 1.4 & 93.7 & 96.1 & 97.0 & 96.9 & 2772 \\
+ & Round 1, own labels, KL & 28.6 & 32.4 & 24.7 & 48.1 & 1.6 & 94.5 & 96.4 & 88.5 & 95.8 & 2690 \\
+\rowcolor{gray!15}  & Round 2, own labels, KL & 23.7 & 27.3 & 20.0 & 50.5 & 5.1 & 95.9 & 95.4 & 73.7 & 79.2 & 2394 \\
+\rowcolor{gray!15}  & Round 2, random labels, KL & 27.8 & 34.5 & 21.0 & 48.3 & 3.1 & 93.5 & 95.2 & 70.2 & 95.5 & 2387 \\
+\addlinespace
+Plain & Base & 7.2 & 3.5 & 10.9 & 45.7 & 1.2 & 90.3 & 94.6 & 99.9 & 99.7 & 278 \\
+ & Round 1, own labels, KL & 6.7 & 4.9 & 8.4 & 46.4 & 1.4 & 91.6 & 95.1 & 99.3 & 99.7 & 306 \\
+ & Round 2, own labels, KL & 7.1 & 4.7 & 9.4 & 48.7 & 2.7 & 94.9 & 96.1 & 97.3 & 98.5 & 309 \\
+ & Round 2, random labels, KL & 5.6 & 3.9 & 7.4 & 46.8 & 1.2 & 92.6 & 95.7 & 94.9 & 99.4 & 273 \\
+\midrule
+\multicolumn{12}{l}{\textit{Complete responses only}} \\
+Hard & Base & 39.8 & 56.0 & 24.0 & 48.0 & 1.5 & 93.5 & 96.0 & 99.6 & {--} & 2627 \\
+ & Round 1, own labels, KL & 28.3 & 32.3 & 24.5 & 48.3 & 1.1 & 94.7 & 96.8 & 92.3 & {--} & 2505 \\
+ & Round 2, own labels, KL & 19.7 & 23.3 & 16.3 & 50.8 & 2.6 & 96.5 & 96.9 & 93.0 & {--} & 2402 \\
+\rowcolor{gray!15}  & Round 2, random labels, KL & 27.7 & 34.8 & 20.7 & 48.4 & 2.2 & 93.7 & 95.7 & 73.5 & {--} & 2286 \\
+\addlinespace
+Plain & Base & 7.1 & 3.5 & 10.7 & 45.7 & 1.2 & 90.3 & 94.6 & 100.0 & {--} & 277 \\
+ & Round 1, own labels, KL & 6.6 & 4.9 & 8.2 & 46.5 & 1.4 & 91.6 & 95.1 & 99.4 & {--} & 306 \\
+ & Round 2, own labels, KL & 6.1 & 4.1 & 8.2 & 48.5 & 2.7 & 95.2 & 96.3 & 98.8 & {--} & 304 \\
+ & Round 2, random labels, KL & 5.5 & 3.7 & 7.2 & 46.9 & 1.0 & 92.6 & 95.8 & 95.3 & {--} & 270 \\
+\bottomrule
+\end{tabular}

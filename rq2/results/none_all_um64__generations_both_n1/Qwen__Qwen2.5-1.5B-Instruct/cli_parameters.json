@@ -1,0 +1,12 @@
+{
+    "test_subsample_size": 500,
+    "seed": 42,
+    "temperature": 1.0,
+    "max_tokens": 300,
+    "model": "Qwen/Qwen2.5-1.5B-Instruct",
+    "steering_layers": "[17]",
+    "steering_strength": -1.0,
+    "steering_answ_type": "both",
+    "checkpoint": "rq13/ft_results/none_all_um64/Qwen__Qwen2.5-1.5B-Instruct/model/final",
+    "exp_name": "none_all_um64__generations_both_n1"
+}

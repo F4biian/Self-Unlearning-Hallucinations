@@ -1,0 +1,8 @@
+{
+    "model": "Qwen/Qwen2.5-1.5B",
+    "base": true,
+    "fraction": 0.5,
+    "demos": 4,
+    "max_tokens": 512,
+    "seed": 0
+}

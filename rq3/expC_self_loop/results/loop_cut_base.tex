@@ -1,0 +1,22 @@
+\centering
+\small
+\setlength{\tabcolsep}{2.5pt}
+\begin{tabular}{l l S[table-format=3.0] S[table-format=2.1] S[table-format=2.1] S[table-format=2.1] S[table-format=-2.1] S[table-format=-2.1] S[table-format=4.0] S[table-format=4.0]}
+\toprule
+ & & & \multicolumn{3}{c}{Hallucination rate (\%)} & \multicolumn{2}{c}{Change} & \multicolumn{2}{c}{Length} \\
+\cmidrule(lr){4-6} \cmidrule(lr){7-8} \cmidrule(lr){9-10}
+{Model} & {Responses} & {Prompts} & {Base} & {Base, cut} & {Model} & {pp} & {\%} & {Base, cut} & {Model} \\
+\midrule
+Round 1, own labels, KL & All & 980 & 39.9 & 38.4 & 28.6 & -9.8 & -25.5 & 2367 & 2690 \\
+ & Complete & 939 & 39.5 & 37.9 & 28.3 & -9.6 & -25.3 & 2337 & 2505 \\
+ & Stopped & 41 & 48.8 & 48.8 & 34.1 & -14.6 & -30.0 & 3059 & 6913 \\
+\midrule
+Round 2, own labels, KL & All & 980 & 39.9 & 37.9 & 23.7 & -14.2 & -37.5 & 2163 & 2394 \\
+ & Complete & 776 & 39.9 & 39.0 & 19.7 & -19.3 & -49.5 & 2265 & 2402 \\
+ & Stopped & 204 & 39.7 & 33.3 & 38.7 & 5.4 & 16.2 & 1775 & 2366 \\
+\midrule
+Round 2, random labels, KL & All & 980 & 39.9 & 38.5 & 27.8 & -10.7 & -27.9 & 2207 & 2387 \\
+ & Complete & 936 & 40.1 & 38.7 & 27.7 & -11.0 & -28.5 & 2194 & 2286 \\
+ & Stopped & 44 & 36.4 & 34.1 & 29.5 & -4.5 & -13.3 & 2491 & 4524 \\
+\bottomrule
+\end{tabular}
